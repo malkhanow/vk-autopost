@@ -624,5 +624,10 @@
       }
     },
     "file_fails": {}
+  },
+  "custom-studio": {
+    "tie_index": 0,
+    "used_photos": [],
+    "slot_done": {}
   }
 }
