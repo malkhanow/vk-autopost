@@ -195,7 +195,7 @@
     "report": "pdf",
     "support_sla_hours": 4
   },
-  "tg_channel": "",
+  "tg_channel": "@customstudio_print",
   "morning_photo": false,
   "holidays_extra": "",
   "yandex_folder": "Autopost WORK/custom-studio",
