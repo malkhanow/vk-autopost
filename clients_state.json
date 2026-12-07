@@ -626,8 +626,33 @@
     "file_fails": {}
   },
   "custom-studio": {
-    "tie_index": 0,
+    "tie_index": 1,
     "used_photos": [],
-    "slot_done": {}
+    "slot_done": {},
+    "last_day": "пн",
+    "today_used": [
+      "Фото работ"
+    ],
+    "queue_info": {
+      "to_post": {
+        "at": "2026-12-07 07:21 UTC",
+        "files": 0,
+        "images": 0,
+        "videos": 0,
+        "skipped": {},
+        "images_over_limit": 0,
+        "oldest": []
+      }
+    },
+    "cycles": {
+      "fmt:photo_case": 1,
+      "opener": 1,
+      "topic:Фото работ": 1
+    },
+    "recent": {
+      "Фото работ": [
+        "Почему текст на футболке иногда считывается как удачная шутка, а иногда просто как набор"
+      ]
+    }
   }
 }
