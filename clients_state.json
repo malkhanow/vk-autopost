@@ -626,12 +626,13 @@
     "file_fails": {}
   },
   "custom-studio": {
-    "tie_index": 1,
+    "tie_index": 2,
     "used_photos": [],
     "slot_done": {},
     "last_day": "пн",
     "today_used": [
-      "Фото работ"
+      "Фото работ",
+      "Частые вопросы"
     ],
     "queue_info": {
       "to_post": {
@@ -642,17 +643,38 @@
         "skipped": {},
         "images_over_limit": 0,
         "oldest": []
+      },
+      "rubrics/faq": {
+        "at": "2026-12-07 07:27 UTC",
+        "files": 1,
+        "images": 1,
+        "videos": 0,
+        "skipped": {},
+        "images_over_limit": 0,
+        "oldest": [
+          [
+            "ЧЗВ.png",
+            1.5
+          ]
+        ]
       }
     },
     "cycles": {
       "fmt:photo_case": 1,
-      "opener": 1,
-      "topic:Фото работ": 1
+      "opener": 2,
+      "topic:Фото работ": 1,
+      "fmt:faq": 1,
+      "faq": 1
     },
     "recent": {
       "Фото работ": [
         "Почему текст на футболке иногда считывается как удачная шутка, а иногда просто как набор"
+      ],
+      "Частые вопросы": [
+        "Можно ли заказать одну футболку? Да, мы принимаем заказы от одного изделия. Тираж не"
       ]
-    }
+    },
+    "file_fails": {},
+    "loop_rubrics_faq": "ЧЗВ.png"
   }
 }
