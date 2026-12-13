@@ -200,7 +200,7 @@
   "holidays_extra": "",
   "yandex_folder": "Autopost WORK/Custom Studio",
   "post_format": null,
-  "active": false,
+  "active": true,
   "iterations": 0,
   "photo_topics": [
     "футболки с иллюстрациями и рисунками",
